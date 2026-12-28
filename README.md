@@ -14,15 +14,19 @@ flowchart LR
 
 ## Run it
 
-1. Open `duallens-analytics.ipynb` in Google Colab.
-2. Save a `config.json` in your Google Drive, in `Colab Notebooks/`. Never commit this file. It holds your own key and base URL:
+You need your own OpenAI API key. Mine is not in this repo, and the notebook gives an `AuthenticationError` without a valid one. OpenAI charges your account for what you use.
+
+1. Create a key at [platform.openai.com/api-keys](https://platform.openai.com/api-keys).
+2. Put your key in a file called `config.json`:
 
    ```json
-   {"API_KEY": "your-key", "OPENAI_API_BASE": "your-base-url"}
+   {"API_KEY": "your-openai-key", "OPENAI_API_BASE": "https://api.openai.com/v1"}
    ```
 
-3. Upload `Companies-AI-Initiatives.zip` to `/content/` in Colab.
-4. Run the install cell, restart the session, then run the rest from the top.
+3. Save the file in your own Google Drive, in `Colab Notebooks/`. Never share or commit it.
+4. Click **Open in Colab** at the top of this page.
+5. Upload `Companies-AI-Initiatives.zip` to `/content/` in Colab.
+6. Run the install cell, restart the session, then run the rest from the top. Allow access to your Drive when Colab asks.
 
 ## Files
 
