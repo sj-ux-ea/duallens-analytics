@@ -1,5 +1,7 @@
 # DualLens Analytics
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sj-ux-ea/duallens-analytics/blob/main/duallens-analytics.ipynb)
+
 I'm Shubhra, an enterprise architect. This project looks at five companies (Google, Microsoft, IBM, Nvidia and Amazon) through two lenses: their stock data and their AI plans. A company can have strong financials and weak AI plans, or the other way round, and looking at only one side misses that.
 
 ```mermaid
